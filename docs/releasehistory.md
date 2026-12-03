@@ -13,12 +13,31 @@ Please note that all releases prior to a version 1.0.0 are considered pre-releas
 
 ## Current development
 
-### 0.5.4beta1 - 2025-07-14
+## 0.5.5 - 2026-09-16
+
+### New features
+
+* #1414 Add support for Python 3.14.
+
+### Miscellaneous improvements
+
+* #1530 Defer evaluation of type annotations and guard annotation-only imports.
+
+### Documentation improvements
+
+* #1526 Use Sage 2.3.0 in documentation examples.
+* #1537 Assorted documentation fixes.
+
+## 0.5.4 - 2026-07-14
+
+No changes from 0.5.4beta1.
+
+## 0.5.4beta1 - 2026-07-14
 
 * #1502 Fix 1-4 exceptions with virtual sites and split non-bonded forces
 * #1501 Add compatibility with Pydantic 2.13 and newer
 
-## 0.5.3 - 2025-04-30
+## 0.5.3 - 2026-04-30
 
 ### Breaking changes
 
@@ -37,14 +56,14 @@ Please note that all releases prior to a version 1.0.0 are considered pre-releas
 * #1468 Update charge assignment documentation to include NAGL-based charge models.
 * #1470 Update citation guidelines.
 
-## 0.5.2 - 2025-03-02
+## 0.5.2 - 2026-03-02
 
 ### Bug fixes
 
 * #1454 Fixes a bug that causes cache operations to error under some circumstances.
-* #1435 Fixes a bug in which `Colletion.set_force_field_parameters` did not update force field parameters upon export to simulation engines.
+* #1434 Fixes a bug in which `Collection.set_force_field_parameters` did not update force field parameters upon export to simulation engines.
 
-## 0.5.1 - 2025-02-25
+## 0.5.1 - 2026-02-25
 
 ### Breaking changes
 
@@ -63,7 +82,7 @@ Please note that all releases prior to a version 1.0.0 are considered pre-releas
 
 * #1446 Improves OpenMM export speed for systems containing very large molecules
 
-## 0.5.0 - 2025-01-08
+## 0.5.0 - 2026-01-13
 
 * #1332 Introduces the following behavior changes to the private Packmol wrappers:
   * Packmol version 20.15.0 or newer is recommended.
@@ -110,7 +129,7 @@ Please note that all releases prior to a version 1.0.0 are considered pre-releas
 ### Bug fixes
 
 * #1340 Fixes JSON deserialization issues when charges come from `NAGLCharges` or `ChargeIncrementModel`.
-* #1325 Fixes some parameter bookkeepping in `Interchange.combine`, particularly when combining similar objects previously created too many `_DUPLICATE` tags.
+* #1325 Fixes some parameter bookkeeping in `Interchange.combine`, particularly when combining similar objects previously created too many `_DUPLICATE` tags.
 * #1334 Improves error reporting when Amber calculates non-numeric energies.
 * #1337 Fixes a bug in which errors were sometimes raised when valence parameters were missing but not needed.
 
@@ -389,7 +408,7 @@ Please note that all releases prior to a version 1.0.0 are considered pre-releas
 * #891 Adds support for hydrogen mass repartitioning (HMR) in GROMACS export. Note that this implementation never modifies masses in waters and requires the system contains no virtual sites.
 * #887 Adds support for hydrogen mass repartitioning (HMR) in OpenMM export. Note that this implementation never modifies masses in waters and requires the system contains no virtual sites.
 
-### 0.3.19 - 2024-02-05
+## 0.3.19 - 2024-02-05
 
 * #867 Tags `PotentialKey.virtual_site_type` with the associated type provided by SMIRNOFF parameters.
 * #857 Tags `PotentialKey.associated_handler` when importing data from OpenMM.
